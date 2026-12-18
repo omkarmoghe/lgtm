@@ -1,26 +1,26 @@
 {
-	"name": "lgtm",
-	"version": "0.0.1",
-	"private": true,
-	"type": "module",
-	"description": "PR Dashboard desktop app built with Electrobun, Vite, and Preact",
-	"scripts": {
-		"dev": "concurrently \"bun run dev:view\" \"bun run dev:app\"",
-		"dev:view": "electrobun prepare && vite --port 5173",
-		"dev:app": "electrobun prepare && vite build && electrobun dev --watch",
-		"build": "electrobun prepare && vite build && electrobun build --env=stable",
-		"typecheck": "electrobun prepare && tsc --noEmit"
-	},
-	"dependencies": {
-		"preact": "11.3.0"
-	},
-	"devDependencies": {
-		"@babel/core": "7.29.17",
-		"@preact/preset-vite": "2.10.6",
-		"@types/bun": "1.4.5",
-		"concurrently": "9.2.5",
-		"electrobun": "2.0.8",
-		"typescript": "5.9.3",
-		"vite": "7.3.7"
-	}
+  "name": "lgtm",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "PR Dashboard desktop app built with Electrobun, Vite, and Preact",
+  "scripts": {
+    "dev": "concurrently \"bun run dev:view\" \"bun run dev:app\"",
+    "dev:view": "electrobun prepare && vite --port 5173",
+    "dev:app": "electrobun prepare && vite build && electrobun dev --watch",
+    "build": "electrobun prepare && vite build && electrobun build --env=stable",
+    "typecheck": "electrobun prepare && tsc --noEmit"
+  },
+  "dependencies": {
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.17",
+    "@preact/preset-vite": "2.10.6",
+    "@types/bun": "1.4.5",
+    "concurrently": "9.2.5",
+    "electrobun": "2.0.8",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  }
 }
